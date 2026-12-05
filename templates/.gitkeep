@@ -1,1 +1,15 @@
 
+AWSTemplateFormatVersion: '2010-09-09'
+
+Description: Minha primeira Stack com AWS CloudFormation
+
+Resources:
+  MeuBucketS3:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
